@@ -1,6 +1,6 @@
 # SEO Audit Checklist
 
-A practical, copy-and-use checklist for auditing the technical health, on-page quality and search performance of any website. Use it for your own site, for client work, or before and after a redesign.
+A practical, copy-and-use checklist for auditing the technical health, on-page quality and search performance of any website. It covers the fundamentals of [SEO & web development](https://www.rmakash.com/): crawling, speed, content and structure. Use it for your own site, for client work, or before and after a redesign.
 
 > **How to use it:** Work from top to bottom. Fix blockers (indexing, crawling, errors) first, then speed and mobile usability, then content and structure. Tick each box as you go.
 
